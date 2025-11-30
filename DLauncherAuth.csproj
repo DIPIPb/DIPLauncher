@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>
+```
+
+4. Подключите репозиторий к Railway
+5. Railway автоматически развернёт сервер
+
+### 2.4 Получите URL вашего сервера
+
+После деплоя Railway покажет URL типа:
+```
+https://dlauncher-auth-production-xxxx.up.railway.app
